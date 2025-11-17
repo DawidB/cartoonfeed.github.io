@@ -1,6 +1,6 @@
 # CartoonFeed - Baza Filmów Animowanych
 
-Aplikacja React + TypeScript wyświetlająca bazę filmów animowanych z TMDB API, hostowana na GitHub Pages.
+Aplikacja React + TypeScript prezentująca top 10 najpopularniejszych filmów animowanych z darmowego Studio Ghibli API (Free Public APIs), hostowana na GitHub Pages.
 
 ## 🚀 Uruchomienie projektu
 
@@ -23,6 +23,7 @@ npm run preview
 - **React 19** - UI framework
 - **TypeScript** - typowanie
 - **Vite** - narzędzie budowania
+- **Studio Ghibli API** (Free Public APIs) - źródło danych
 - **GitHub Pages** - hosting
 - **GitHub Actions** - automatyczne wdrożenie
 
@@ -44,7 +45,7 @@ Projekt automatycznie wdraża się na GitHub Pages przy każdym push do gałęzi
 │   └── workflows/
 │       └── deploy.yml          # GitHub Actions workflow
 ├── src/
-│   ├── App.tsx                 # Główny komponent aplikacji
+│   ├── App.tsx                 # Główny komponent z logiką Studio Ghibli API
 │   ├── App.css                 # Style aplikacji
 │   ├── main.tsx                # Punkt wejścia
 │   └── index.css               # Globalne style
@@ -55,11 +56,11 @@ Projekt automatycznie wdraża się na GitHub Pages przy każdym push do gałęzi
 
 ## 🎯 Następne kroki
 
-1. Integracja z TMDB API
-2. Implementacja siatki kart filmów
-3. Dodanie paginacji
-4. Filtry i sortowanie
-5. Responsywny design
+1. Dodanie paginacji i obsługi większej liczby wyników
+2. Filtry i sortowanie po gatunkach lub ocenach
+3. Widok szczegółów filmu / modal
+4. Testy jednostkowe logiki pobierania danych
+5. Rozbudowana obsługa stanów błędów i skeletonów
 
 ## 📝 Licencja
 

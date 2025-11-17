@@ -15,7 +15,7 @@ Aplikacja SPA (Single Page Application)
 Responsywny design dostosowany do urządzeń mobilnych i desktopowych
 Prosty i intuicyjny interfejs użytkownika
 Optymalizacja pod kątem SEO
-TMDB API jako źródło danych
+OMDB API jako źródło danych
 
 # 🔒 Project Assumptions
 Strona będzie hostowana na GitHub Pages
