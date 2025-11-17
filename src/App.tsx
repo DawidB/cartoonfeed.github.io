@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const MOVIES_LIMIT = 10
+const MOVIES_LIMIT = 12
 const API_URL = 'https://ghibliapi.vercel.app/films'
 
 type GhibliFilm = {
@@ -113,9 +113,9 @@ function App() {
   return (
     <div className="app">
       <header className="header">
-        <p className="eyebrow">Top {MOVIES_LIMIT} · Free Public API</p>
-        <h1>CartoonFeed</h1>
-        <p>Najpopularniejsze filmy animowane według ocen krytyków (rt_score)</p>
+        <p className="eyebrow">Top {MOVIES_LIMIT} bajek</p>
+        <h1>Najlepsze bajki Studia Ghibli</h1>
+        <p>CartoonFeed prezentuje 12 najwyżej ocenianych produkcji według wskaźnika rt_score</p>
       </header>
 
       <main className="main">{renderContent()}</main>

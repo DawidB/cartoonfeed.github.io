@@ -1,6 +1,6 @@
 # CartoonFeed - Baza Filmów Animowanych
 
-Aplikacja React + TypeScript prezentująca top 10 najpopularniejszych filmów animowanych z darmowego Studio Ghibli API (Free Public APIs), hostowana na GitHub Pages.
+Aplikacja React + TypeScript prezentująca top 12 najpopularniejszych filmów animowanych z darmowego Studio Ghibli API (Free Public APIs), hostowana na GitHub Pages.
 
 ## 🚀 Uruchomienie projektu
 
